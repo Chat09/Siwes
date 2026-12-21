@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box{
+    background-color: blue;
+    padding: 50px;
+    max-width: fit-content;
+    animation: bluebox 2s infinite;
+}
+.box:hover{
+    transition: ease-in-out .5s;
+    cursor: pointer;
+    background-color: green;
+    color: #ffffff;
+}
+@keyframes bluebox {
+    0%{
+        transform:rotateX(0deg) rotateY(0deg) rotateZ(0deg);
+    }
+    33%{
+        transform: rotateX(180deg) rotateY(0deg) rotateZ(0deg);
+    }
+    67%{
+        transform: rotateX(180deg) rotateY(180deg) rotateZ(0deg);
+    }
+    100%{
+        transform: rotateX(180deg) rotateY(180deg) rotateZ(180deg);
+    }
+}
+    </style>
+</head>
+<body>
+    <div class="box">
+    <h1>PSEUDO CLASSES</h1>
+</div>
+</body>
+</html>
